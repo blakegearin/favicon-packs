@@ -423,7 +423,10 @@ fpLogger.info('content.js loaded')
   }
 
   // Avoid running on demo site
-  if (window.location.href.includes('faviconpacks.com')) {
+  if (
+    window.location.hostname === 'faviconpacks.blakegearin.com' ||
+    window.location.href.includes('faviconpacks.com')
+  ) {
     fpLogger.info('Running on demo site, halting execution')
     return
   }
